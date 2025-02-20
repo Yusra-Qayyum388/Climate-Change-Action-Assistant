@@ -1,0 +1,15 @@
+# Packages required to run project
+requests
+bs4
+streamlit
+openai
+python-dotenv
+beautifulsoup4
+langchain
+openai
+pinecone-client
+tiktoken
+streamlit-chat
+isort
+black
+pypdf
