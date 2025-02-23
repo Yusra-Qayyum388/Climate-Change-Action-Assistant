@@ -117,4 +117,3 @@ Utilized for generating semantic text embeddings.
 
 
 
-**Good luck and have fun building your Climate Change Action Assistant!**
